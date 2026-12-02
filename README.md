@@ -1,6 +1,6 @@
 # POD
 
-A Project On Demand, aka POD, is a starter kit of folders, templates, and setup instructions for running a software project with AI coding agents in tools like [Cursor](https://cursor.com) and [Claude Code](https://www.anthropic.com/claude-code).
+A Project On Demand, aka POD, is a starter kit of folders, templates, and setup instructions for running a software project with AI coding agents in tools like [Claude Code](https://www.anthropic.com/claude-code).
 
 POD has everything necessary to keep just the right amount of documentation and context needed so that work can seamlessly start, stop, and resume from the same device or another one, so long as you use Github or some other service to make POD folders available anywhere you work.
 
