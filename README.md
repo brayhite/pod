@@ -47,10 +47,10 @@ POD/
 
 ## Getting started
 
-1. Clone this repo or download it as a ZIP.
-2. Copy the `POD/Start Here` folder to wherever you keep projects, and rename it to your project's name. If you don't have a name yet, call it `Unknown`.
-3. Open the renamed folder in your AI coding tool.
-4. Open the "How to POD" file for instructions on what's next; there are only 1 or 2 more steps to go before you're ready to start building
+1. **Download POD.** Clone this repo, or choose **Code → Download ZIP**.
+2. **Make your project folder.** Copy `POD/Start Here` to wherever you keep projects, and name it "New Project" or your preferred project name.
+3. **Open that folder** in your AI coding tool.
+4. **Run the setup prompt.** Copy it from step 4 of [How to POD](POD/How%20to%20POD.md#getting-started), fill in your project's details, and paste it into a new chat. Your AI tool takes it from there.
 
 ## Choosing a rules file
 

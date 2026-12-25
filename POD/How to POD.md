@@ -31,10 +31,10 @@ POD - root folder
 The basic instructions for using this folder are:
 
 1. Create a copy of the "Start Here" folder
-2. Rename it to a project name - if you aren't sure, call it "Unknown"
+2. Rename it to a project name - if you aren't sure, call it "New Project"
 3. Open the folder in your AI coding tool
 4. In a new agent chat, say:
-  Please run the RUNFIRST instructions. The project name is {what you said for the folder, including "unknown"}. Execute the {basic or advanced} instructions. Here is my {basic/advanced} context: {whatever context helps set up the files}. I confirm {this is/this is not} basic."
+  Please run the RUNFIRST instructions. The project name is {what you said for the folder, including "New Project"}. Execute the {basic or advanced} instructions. Here is my {basic/advanced} context: {whatever context helps set up the files}. I confirm {this is/this is not} basic.
 
 
 
@@ -72,7 +72,7 @@ Keep one entry per date. If more changes are made on a date that already has an 
 
 ### Versions
 
-- 20261225: v.05 – Replaced mentions of a specific AI tool with general wording; Version History now keeps one entry per date; optional doc lists add Product Rules, Terminology, and Copy, and drop Decisions.
+- 20261225: v.05 – Replaced mentions of a specific AI tool with general wording; Version History now keeps one entry per date; optional doc lists add Product Rules, Terminology, and Copy, and drop Decisions; the fallback project name is now "New Project" instead of "Unknown"; removed a stray quotation mark from the setup prompt.
 - 20260927: v.04 – Aligned the Start Here outline and the wind-down path with the current folders: `Templates/` beside Developer Documentation, agent templates inside `Templates/`, and Session Wind-Down in `Reference/`.
 - 20260926: v.03 – Updated folder outline for the new Developer Documentation structure (README, Session Wind-Down, In Progress / Future Work / Reference folders, Templates); added "Ending and Resuming Sessions"; added best practices for optional docs and keeping Project Status focused.
 - 20260216: v.02 – Added instructions for handling an unknown project name.

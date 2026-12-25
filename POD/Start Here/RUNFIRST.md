@@ -22,7 +22,7 @@ These instructions are to be followed when a new project is started. The "## Ste
 	c. Context for the project
 	d. Current date
 	e. If "basic" preference shared, an explicit confirmation for preference 
-4. If any of the above is unknown or unclear, except for "Project name", then confirm and clarify before proceeding. If "Project name" isn't clear, because it wasn't specified in the prompt, or the root folder is "Start Here", "Unknown", or something similar, then use a {project_name} placeholder in any documentation, and in the names of files and folders. Call this out explicitly in the rules file with instructions to update the placeholders once it's defined.
+4. If any of the above is unknown or unclear, except for "Project name", then confirm and clarify before proceeding. If "Project name" isn't clear, because it wasn't specified in the prompt, or the project name or root folder is "Start Here", "New Project", "Unknown", or something similar, then use a {project_name} placeholder in any documentation, and in the names of files and folders. Call this out explicitly in the rules file with instructions to update the placeholders once it's defined.
 5. Begin following the steps provided under "## Basic" or "## Advanced" depending on which is preferred. Use the information in "## Using Context" and "## Creating the Files" as advised.
 
 ## Basic
@@ -203,7 +203,7 @@ History of changes to this doc. Entries should follow this format, unless specif
 Keep one entry per date. If more changes are made on a date that already has an entry, add them to that entry and update its version number instead of starting a new one.
 
 ### Versions
-- 20261225: v.06 – Replaced mentions of a specific AI tool with general wording; "## Cursor Rules" is now "## Rules File", and the default rules file is `AGENTS.md` instead of `.cursorrules`; Version History keeps one entry per date, and the rules file tells agents to do the same; the setup entry in a new project's Changelog takes its version number from this Version History instead of a fixed one.
+- 20261225: v.06 – Replaced mentions of a specific AI tool with general wording; "## Cursor Rules" is now "## Rules File", and the default rules file is `AGENTS.md` instead of `.cursorrules`; Version History keeps one entry per date, and the rules file tells agents to do the same; the setup entry in a new project's Changelog takes its version number from this Version History instead of a fixed one; "New Project" now counts as an undecided project name.
 - 20261201: v.05 – Project Overview is a one-page introduction to the project. Product Rules, Terminology, and Copy are new optional docs. Updated the setup questions, the core and optional doc lists, and the rules-file map to match.
 - 20260927: v.04 – Pointed setup, copy instructions, and the rules-file map at the current folders: `Templates/` at the project root, agent templates inside it, and Session Wind-Down in `Developer Documentation/Reference/`.
 - 20260926: v.03 – Replaced "Project Overview and History" and "QA and Debugging" with templated core docs (Project Overview, QA and Testing, Backlog, Project Status, Changelog); added Session Wind-Down, doc map README, In Progress / Future Work / Reference folders, and optional doc templates; added "## Creating the Files" and a shared "## Report"; rules file is now `.cursorrules` (not `.cursor_rules`) written as a short pointer map; every agent gets a Project Status row.
