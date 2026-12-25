@@ -2,29 +2,31 @@
 
 The original state of the POD folder is:
 
-POD - root folder 
-
-1. How to POD file (you are probably here)
-2. Start Here folder
-  . RUNFIRST file
-  . Developer Documentation folder
-  1. README file (map of the docs)
-  2. In Progress folder
-  3. Future Work folder
-  4. Reference folder
-    . Session Wind-Down file
-    Templates folder
-  5. README file
-  6. Agent Instructions Template file
-  7. Agent Handoff Template file
-  8. Core templates: project status, backlog, changelog, project overview, QA and testing
-  9. Optional templates: backlog archive, product rules, terminology, copy, implementation principles, architecture, implementation plan, design spec
-    Agent Instructions folder (empty until agent files are created)
-    Agent Handoffs folder (empty until handoff files are created)
-    Archive folder
-    Code folder
-
-
+```
+POD/
+├── How to POD.md                  You are probably here
+└── Start Here/                    Copy this folder to start a new project
+    ├── RUNFIRST.md                One-time setup instructions for the agent
+    ├── Developer Documentation/
+    │   ├── README.md              Map of the docs
+    │   ├── In Progress/           Empty at start
+    │   ├── Future Work/           Empty at start
+    │   └── Reference/
+    │       └── Session Wind-Down.md
+    ├── Templates/
+    │   ├── README.md              What each template is for and when to use it
+    │   ├── agent-instructions.md
+    │   ├── agent-handoff.md
+    │   ├── Core templates         Project status, backlog, changelog, project
+    │   │                          overview, QA and testing
+    │   └── Optional templates     Backlog archive, product rules, terminology,
+    │                              copy, implementation principles, architecture,
+    │                              implementation plan, design spec
+    ├── Agent Instructions/        Empty until agent files are created
+    ├── Agent Handoffs/            Empty until handoff files are created
+    ├── Archive/                   Historical docs
+    └── Code/                      Your project's code
+```
 
 ## Getting Started
 
@@ -72,7 +74,7 @@ Keep one entry per date. If more changes are made on a date that already has an 
 
 ### Versions
 
-- 20261225: v.05 – Replaced mentions of a specific AI tool with general wording; Version History now keeps one entry per date; optional doc lists add Product Rules, Terminology, and Copy, and drop Decisions; the fallback project name is now "New Project" instead of "Unknown"; removed a stray quotation mark from the setup prompt.
+- 20261225: v.05 – Replaced mentions of a specific AI tool with general wording; Version History now keeps one entry per date; optional doc lists add Product Rules, Terminology, and Copy, and drop Decisions; the fallback project name is now "New Project" instead of "Unknown"; removed a stray quotation mark from the setup prompt; the folder outline is now a tree, so it displays correctly on GitHub.
 - 20260927: v.04 – Aligned the Start Here outline and the wind-down path with the current folders: `Templates/` beside Developer Documentation, agent templates inside `Templates/`, and Session Wind-Down in `Reference/`.
 - 20260926: v.03 – Updated folder outline for the new Developer Documentation structure (README, Session Wind-Down, In Progress / Future Work / Reference folders, Templates); added "Ending and Resuming Sessions"; added best practices for optional docs and keeping Project Status focused.
 - 20260216: v.02 – Added instructions for handling an unknown project name.
