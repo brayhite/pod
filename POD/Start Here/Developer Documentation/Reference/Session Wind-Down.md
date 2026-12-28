@@ -4,7 +4,7 @@
 
 Leave a short, durable record of this chat so that the next session has context to keep the work going — even in a new chat or on a different device.
 
-The record lives in existing living docs (mainly `Project Status.md`). Do not create a separate session log.
+The record lives in existing living docs (mainly `Project Status.md` and `Open Threads.md`). Do not create a separate session log.
 
 ---
 
@@ -16,7 +16,7 @@ The record lives in existing living docs (mainly `Project Status.md`). Do not cr
 
 **Start of next session:**
 
-> Continue from living docs only (ignore prior chat). Read `Developer Documentation/Project Status.md` (Now + Agents), then any linked plan/spec and Backlog rows. Recommend what to do next.
+> Continue from living docs only (ignore prior chat). Read `Developer Documentation/Project Status.md` and `Developer Documentation/Open Threads.md`, then any linked plan/spec and Backlog rows. Recommend what to do next.
 
 ---
 
@@ -33,7 +33,7 @@ Capture only what the next agent needs to pick up cleanly. Prefer a few concrete
 
 **Add when it matters**
 
-- Open decisions or blockers the next session will hit
+- Open questions, decisions, or blockers, and work handed to a subagent that isn't finished
 - Intentional pauses ("stopped here because…")
 - Anything that would be wrong if the next agent only read an outdated Project Status row
 
@@ -43,9 +43,8 @@ Skip narrative, debate history, and "we also discussed…" unless it changes wha
 
 ## Where to write it
 
-1. **Project Status** — primary handoff surface  
-   - Refresh **Now** for work this session touched. In **Notes**, when useful, include a brief "Last worked:" line (state, decision, or stop point).  
-   - Update **this** agent's **Agents** row: IDs, building / blocked / idle, next step in a sentence or two. If this session's role has no row yet, add one.  
+1. **Project Status** — where the next session starts  
+   - Refresh **Now** for work this session touched. Fill in **Where it stands** and **Next step**, so the row makes sense without this chat.  
    - Do **not** add Next or Later sections to Project Status.  
    - Set **Last verified** to today.
 
@@ -53,7 +52,10 @@ Skip narrative, debate history, and "we also discussed…" unless it changes wha
 
 3. **Active plan or spec** — only if phases, status, or "next" notes need to match what Project Status says.
 
-4. **Agent Handoffs** — only when another *role* must act (use the handoff doc for that pair). Not a dump of this chat.
+4. **Open Threads**
+   - Add anything still waiting on the product owner or a role.
+   - Close what was answered, after recording the outcome in the doc that owns it.
+   - Delete rows closed more than 14 days ago.
 
 Ship / pause / archive workflows stay with those docs (see the Developer Documentation README); wind-down just makes Project Status and related docs true enough to resume.
 
@@ -61,7 +63,7 @@ Ship / pause / archive workflows stay with those docs (see the Developer Documen
 
 ## Shared files
 
-Other sessions may edit the same docs. Re-read before writing. Change your Agents row and the Now / Backlog rows you own; leave other agents' snapshots alone.
+Other sessions may edit the same docs. Re-read before writing. Change only the Project Status, Backlog, and Open Threads rows this session worked on, apart from deleting old closed threads.
 
 ---
 

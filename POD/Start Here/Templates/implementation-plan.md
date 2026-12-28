@@ -1,6 +1,6 @@
 # Implementation Plan - [name]
 
-**Template version:** v.05
+**Template version:** v.06
 
 ## How to use this doc
 
@@ -88,7 +88,7 @@ N. **Update evergreen docs**
 
 ### QA Code Review
 
-What to ask QA to review, and after which phase. Make each request by writing it in the handoff between the building agent and the QA agent in `Agent Handoffs/`. QA checks the change against the evergreen docs as well as this plan.
+What to ask Quality to review, and after which phase. Make each request by adding a row for Quality to Open Threads that links this plan. Quality checks the change against the evergreen docs as well as this plan.
 
 - 
 

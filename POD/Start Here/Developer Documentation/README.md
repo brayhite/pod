@@ -8,7 +8,8 @@ Front door for project docs. Keep this map current when the layout changes.
 |------|---------|------------|
 | **This README** | Map of the docs and where things go. | Ships with POD |
 | `Reference/Session Wind-Down.md` | End-of-session handoff so the next chat (or device) can resume from the docs alone. | Ships with POD |
-| `Project Status.md` | *Now*: in-flight work plus one snapshot row per agent role. No Next / Later sections. | RUNFIRST (core) |
+| `Project Status.md` | *Now*: in-flight work, where it stands, and the next step. No Next / Later sections. | RUNFIRST (core) |
+| `Open Threads.md` | Questions and requests waiting on the product owner or a role. | RUNFIRST (core) |
 | `Backlog.md` | Open bugs, enhancements, and features — what to pick up next. | RUNFIRST (core) |
 | `Changelog.md` | *Then*: newest-first record of shipped work and meaningful changes. | RUNFIRST (core) |
 | `Backlog Archive.md` | Closed Backlog rows, IDs preserved. | Optional — add the first time a Backlog row closes |
@@ -19,14 +20,18 @@ Blank forms for all of these (and the optional Reference docs, plans, and specs)
 
 ## Folders
 
-Beside this folder at the project root: `Templates/`, `Agent Instructions/`, `Agent Handoffs/`, `Archive/`, `Code/`, and the rules file (`AGENTS.md` or equivalent) that points agents here.
+Beside this folder at the project root: `Templates/`, `Role Guidance/`, `Archive/`, `Code/`, and the rules file (`AGENTS.md` or equivalent) that points agents here.
 
 ### Reference
 
 Stable truth — not a weekly log.
 
-- **Core:** `Project Overview.md` (what the project is, who it's for, and how it works), `QA and Testing.md` (how we test today).
-- **Optional:** `Product Rules.md` (rules users can rely on across features), `Terminology.md` (the product's words), `Copy.md` (on-screen text), `Architecture.md`, `Implementation Principles.md` — add each when the project has enough substance to fill it.
+- **Core:** `Project Overview.md` (what the project is, who it's for, and how it works), `Architecture.md` (tech stack and how it's built), `QA and Testing.md` (how we test today).
+- **Optional:** `Product Rules.md` (rules users can rely on across features), `Terminology.md` (the product's words), `Copy.md` (on-screen text), `Implementation Principles.md` — add each when the project has enough substance to fill it.
+
+### Role Guidance (project root)
+
+How to work as Engineering, Design, or Quality. The product owner assigns a role in a chat: "You will take on the Design role." These files are the same in every project, so project facts go in the docs here instead.
 
 ### In Progress
 
@@ -55,7 +60,8 @@ Deprecated and historical docs only. **Agents: do not read or cite Archive conte
 | Always-true product or how-we-build | Reference |
 | Done, wrong, or historical | Archive |
 | "What happened on date X" | Changelog |
-| "What's in flight / who last touched it" | Project Status |
+| "What's in flight / what's the next step" | Project Status |
+| "Who needs to answer, decide, or review this" | Open Threads |
 | Structured next work | Backlog |
 | Closed or won't-do Backlog rows | Backlog Archive |
 
@@ -63,8 +69,7 @@ Deprecated and historical docs only. **Agents: do not read or cite Archive conte
 
 ## Session continuity
 
-- **Project Status is the handoff surface.** The **Now** table says what is in flight; the **Agents** table says what each role last did and will do next.
-- **Every agent role gets a row** in Project Status → Agents. Add a row when a role is created in `Agent Instructions/`; remove it when the role is retired.
+- **Project Status says what is in flight**, where it stands, and the next step. **Open Threads says who is needed** to answer, decide, or review something.
 - **End a session** with `Reference/Session Wind-Down.md`. Start the next one from the living docs, not the old chat.
 
 ---
@@ -81,6 +86,6 @@ Living docs carry a short block near the top so readers can tell how fresh they 
 
 Update the date whenever the doc's claims are re-checked.
 
-**Last verified:** 2026-12-01  
+**Last verified:** 2026-12-27  
 **Against:** folder layout + Templates README  
 **Environment:** N/A

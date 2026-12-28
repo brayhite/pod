@@ -1,12 +1,12 @@
 # Architecture
 
-**Template version:** v.04
+**Template version:** v.05
 
 ## How to use this doc
 
 **Current technical truth only.** Update when the system changes.
 
-Fill each section for this project. Use `None` or `Not applicable` when a section doesn't apply — don't delete sections.
+Fill each section for this project. Use `TBD` until there is something to describe, and `None` or `Not applicable` when a section doesn't apply — don't delete sections.
 
 Not this doc: product rules (Product Rules, if used); coding style and conventions (Implementation Principles); shipped history (Changelog); this week's work (Project Status).
 
@@ -19,6 +19,16 @@ Not this doc: product rules (Product Rules, if used); coding style and conventio
 ## Overview
 
 3–5 sentences for engineers: what the system does, target platform/runtime, and the architectural style in one sentence.
+
+---
+
+## Tech stack
+
+The languages, frameworks, platforms, and services this project uses. Mark a choice `Assumption:` until the product owner confirms it.
+
+| Area | Choice | Why |
+|------|--------|-----|
+| | | |
 
 ---
 

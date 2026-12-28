@@ -1,10 +1,10 @@
 # Copy
 
-**Template version:** v.01
+**Template version:** v.02
 
 ## How to use this doc
 
-The words users see in the product, and what the app shows today. **This doc is the requirement for on-screen text.** The product owner edits the **Copy** columns. When a **Copy** value differs from **In code today**, the building agent changes the code or string resources to match, then updates **In code today** in the same change. A design spec proposes copy; once the product owner locks it, it lands here and the spec points here.
+The words users see in the product, and what the app shows today. **This doc is the requirement for on-screen text.** The product owner edits the **Copy** columns. When a **Copy** value differs from **In code today**, Engineering changes the code or string resources to match, then updates **In code today** in the same change. A design spec proposes copy; once the product owner locks it, it lands here and the spec points here.
 
 It is also the implementation reference. **Key** names the string resource each line comes from, so anyone can find where text lives in code, and every screen's text can be compared side by side.
 
