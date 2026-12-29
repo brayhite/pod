@@ -37,7 +37,7 @@ The basic instructions for using this folder are:
 
    > Run RUNFIRST. Here's my idea: {what you want to make, who it's for, and anything you've already decided}
 
-Your AI tool replies with what it understood, what it's assuming, a few questions, and a first step it recommends. Nothing is created until you answer. Reply "go" to accept its suggestions, or tell it what to change. It then sets up the docs and starts on the first step in the same chat.
+Your AI tool replies with what it understood, what it's assuming, a few questions, and a first step it recommends. Nothing is created until you answer, unless you say "Just go" (below). Reply "go" to accept its suggestions, or tell it what to change. It then sets up the docs and starts on the first step in the same chat.
 
 To change the pace, add one of these to your prompt:
 
@@ -71,13 +71,13 @@ Chats end, and you may switch devices. The docs carry the context forward, not t
 ## Best Practices for Humans
 
 1. Context is valuable, even if you plan to say "just go"
-2. Add files and folders to the created Start Here folder and reference them in your initial prompt's context
+2. Add files and folders to your new project folder and reference them in your initial prompt's context
 3. Always keep at least one version of this initial template you downloaded. This gives you a reset button in case your custom set of instructions gets unwieldy
 4. In both the RUNFIRST file and this one is a "Version History" section. Maintain a version history of these files, with one row per date, to learn from best practices and share them with others.
 5. Add your own best practices and tips wherever they fit. Rules for one project belong in its rules file; better ways of working belong in `Role Guidance/`, which you can copy into other projects.
 6. Prototypes are for answering a question. Once one has, decide whether to keep, rebuild, or drop it before building further.
 7. Setup creates only the core docs. Ask for optional ones (Product Rules, Terminology, Copy, Implementation Principles, Backlog Archive) when the project grows into them — the Templates README says when each is worth it.
-8. Project Status only tracks what's in flight now. Keep "what's next" in the Backlog and "what happened" in the Changelog so none of them go stale.
+8. Project Status only tracks what's in flight now, including the next step for that work. Keep work you haven't started in the Backlog and what shipped in the Changelog.
 
 
 
@@ -87,6 +87,7 @@ Newest first, one row per date. If more changes are made on a date that already 
 
 | Date | Notes |
 |------|-------|
+| 2026-12-29 | **v.07:** Clearer wording: "Just go" is the exception to nothing being created until you answer; files go in your new project folder; Project Status includes the next step for work in flight. |
 | 2026-12-27 | **v.06:** New setup prompt, with "just go" and "interview me first" in place of basic and advanced; added "Working with Roles"; replaced agents and handoffs with roles and Open Threads; Version History is a table. |
 | 2026-12-25 | **v.05:** Replaced mentions of a specific AI tool with general wording; Version History now keeps one entry per date; optional doc lists add Product Rules, Terminology, and Copy, and drop Decisions; the fallback project name is now "New Project" instead of "Unknown"; removed a stray quotation mark from the setup prompt; the folder outline is now a tree, so it displays correctly on GitHub. |
 | 2026-09-27 | **v.04:** Aligned the Start Here outline and the wind-down path with the current folders: `Templates/` beside Developer Documentation, agent templates inside `Templates/`, and Session Wind-Down in `Reference/`. |
