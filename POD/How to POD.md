@@ -1,6 +1,6 @@
 # How to POD
 
-**Version:** v.08
+**Version:** v.09
 
 The original state of the POD folder is:
 
@@ -73,6 +73,16 @@ Chats end, and you may switch devices. The docs carry the context forward, not t
 2. In the next chat, say: "Continue from living docs only (ignore prior chat). Read `Developer Documentation/Project Status.md` and `Developer Documentation/Open Threads.md`, then any linked plan/spec and Backlog rows. Recommend what to do next."
 
 
+
+## Improving POD from a Project
+
+As a project grows, its docs show you which templates work and which don't. To bring those lessons back to POD:
+
+1. **Compare.** In a new chat in the project, say: "You will take on the Docs Maintainer role. Compare our docs with the templates they came from. Fix clear drift from the template's rules, ask me about anything that might be a deliberate change, and recommend template updates based on how our docs have evolved."
+2. **Decide.** Approve the updates you want. They're made in this project's templates and logged in its Changelog.
+3. **Bring them back.** For updates that would help every project, open your original POD folder in your AI tool and paste them in. Say: "Apply these approved changes to the matching files in `Start Here`, raise their version numbers, and add them to `Version History.md`." Leave out project names and private details.
+
+New projects get the improvements. Existing projects keep the copies they have.
 
 ## Best Practices for Humans
 

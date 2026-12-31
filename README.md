@@ -70,6 +70,7 @@ The rest of POD is plain Markdown and works the same way.
 - **Project Status only tracks what's in flight.** Put "what's next" in the Backlog and "what happened" in the Changelog.
 - **Add optional docs when you need them, not up front.** `Templates/README.md` explains when each one is worth creating.
 - **Make the files your own.** Your AI tool is told to suggest template changes rather than make them silently, and almost every file has a version number. Record your changes to POD in `POD/Version History.md`.
+- **Bring lessons back to POD.** [Improving POD from a Project](POD/How%20to%20POD.md#improving-pod-from-a-project) shows how to turn what a project taught you into better templates.
 
 See [POD/How to POD.md](POD/How%20to%20POD.md) for the full human guide.
 
