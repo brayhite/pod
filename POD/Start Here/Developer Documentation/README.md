@@ -1,5 +1,7 @@
 # Developer Documentation
 
+**Version:** v.01
+
 Front door for project docs. Keep this map current when the layout changes.
 
 ## Living files
@@ -11,7 +13,7 @@ Front door for project docs. Keep this map current when the layout changes.
 | `Project Status.md` | *Now*: in-flight work, where it stands, and the next step. No Next / Later sections. | RUNFIRST (core) |
 | `Open Threads.md` | Questions and requests waiting on the product owner or a role. | RUNFIRST (core) |
 | `Backlog.md` | Open bugs, enhancements, and features — what to pick up next. | RUNFIRST (core) |
-| `Changelog.md` | *Then*: newest-first record of shipped work and meaningful changes. | RUNFIRST (core) |
+| `Changelog.md` | *Then*: newest-first record of shipped work and meaningful changes, including changes to Reference docs. History, not current facts. | RUNFIRST (core) |
 | `Backlog Archive.md` | Closed Backlog rows, IDs preserved. | Optional — add the first time a Backlog row closes |
 
 Blank forms for all of these (and the optional Reference docs, plans, and specs) live in the project-root `Templates/` folder, beside this folder. See its README for names, locations, and when to create each one.
@@ -24,14 +26,14 @@ Beside this folder at the project root: `Templates/`, `Role Guidance/`, `Archive
 
 ### Reference
 
-Stable truth — not a weekly log.
+Stable truth — not a weekly log. When a decision, rule, value, or term here changes, log it in the Changelog.
 
 - **Core:** `Project Overview.md` (what the project is, who it's for, and how it works), `Architecture.md` (tech stack and how it's built), `QA and Testing.md` (how we test today).
 - **Optional:** `Product Rules.md` (rules users can rely on across features), `Terminology.md` (the product's words), `Copy.md` (on-screen text), `Implementation Principles.md` — add each when the project has enough substance to fill it.
 
 ### Role Guidance (project root)
 
-How to work as Engineering, Design, or Quality. The product owner assigns a role in a chat: "You will take on the Design role." These files are the same in every project, so project facts go in the docs here instead.
+How to work as Engineering, Design, Quality, or Docs Maintainer. The product owner assigns a role in a chat: "You will take on the Design role." These files are the same in every project, so project facts go in the docs here instead.
 
 ### In Progress
 
@@ -86,6 +88,6 @@ Living docs carry a short block near the top so readers can tell how fresh they 
 
 Update the date whenever the doc's claims are re-checked.
 
-**Last verified:** 2026-12-27  
+**Last verified:** 2026-12-31  
 **Against:** folder layout + Templates README  
 **Environment:** N/A

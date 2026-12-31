@@ -1,12 +1,14 @@
 # Implementation Principles
 
-**Template version:** v.03
+**Template version:** v.04
 
 ## How to use this doc
 
 Default rules for day-to-day work and for new implementation plans. A plan may record an exception under **Exceptions to principles**; it should not re-argue these. Give each rule a one-line *Why:* so it isn't reopened.
 
 These rules apply to all code. Older code that doesn't meet a rule yet is a known gap only if it's listed in Architecture → Known constraints, in a row starting **Principle not met** (without an Architecture doc, list it under the rule itself). Anything else that breaks a rule is a new finding, so report it. A change that touches code with a known gap either closes the gap or records it under its plan's **Exceptions to principles**.
+
+**Log changes:** When a decision, rule, value, or term here changes, add a Changelog entry saying what changed, from what to what, and why. Skip typos, rewording, and filling in a `TBD`. Don't keep a history in this doc.
 
 Not this doc: rules the product follows for its users (Product Rules, if used); how the system is laid out today (Architecture); shipped history (Changelog).
 

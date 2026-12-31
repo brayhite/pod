@@ -1,5 +1,7 @@
 # RUNFIRST
 
+**Version:** v.08
+
 One-time setup for a new project. The goal is to get from an idea to the first piece of work quickly, with enough written down that any later chat can pick up from the docs.
 
 If the person asks for something outside these steps, say so and ask whether to continue setup.
@@ -55,7 +57,7 @@ Copy each core template to the name and location given in the Templates README. 
 | Backlog | The first step, plus any features or bugs the person named. Mark the first step `Now` and `in progress` |
 | Project Status | One **Now** row, for the first step |
 | Open Threads | Questions still unanswered. Assumptions that would be costly to get wrong go here, for the product owner to confirm |
-| Changelog | One entry dated today: set up with POD RUNFIRST {latest version in this file's Version History}, and what the project is |
+| Changelog | One entry dated today: set up with POD RUNFIRST {version at the top of this file}, and what the project is |
 
 Don't create optional docs, plans, or specs unless the person asked for them or the first step is to write one.
 
@@ -70,20 +72,6 @@ If the project has no name yet, or it's called "Start Here", "New Project", "Unk
 
 ## 5. Start
 
-1. In a few lines, say what you created and which doc to read first. Mention that they can assign a role in any chat by saying "You will take on the Engineering role" (or Design, or Quality).
+1. In a few lines, say what you created and which doc to read first. Mention that they can assign a role in any chat by saying "You will take on the Engineering role" (or Design, Quality, or Docs Maintainer).
 2. Move this file to `Archive/`.
 3. Take on the role for the agreed first step by reading its file in `Role Guidance/`, and begin the work in this chat.
-
-## Version History
-
-Newest first, one row per date. If more changes are made on a date that already has a row, add them to that row and update its version number.
-
-| Date | Notes |
-|------|-------|
-| 2026-12-27 | **v.07:** Rewritten around one playback message, then straight into the first piece of work. Basic and advanced are replaced by "just go" and "interview me first". Agent instructions and handoffs are replaced by Role Guidance and Open Threads. The rules file is a template. Architecture is a core doc. Version histories are tables. |
-| 2026-12-25 | **v.06:** General wording instead of a specific AI tool; `AGENTS.md` as the default rules file; one version history entry per date. |
-| 2026-12-01 | **v.05:** One-page Project Overview; Product Rules, Terminology, and Copy added as optional docs. |
-| 2026-09-27 | **v.04:** Paths updated for the current folders. |
-| 2026-09-26 | **v.03:** Templated core docs, Session Wind-Down, and a short rules file. |
-| 2026-02-16 | **v.02:** Clearer instructions for getting started. |
-| 2025-12-26 | **v.01:** Created. |

@@ -1,6 +1,6 @@
 # Copy
 
-**Template version:** v.02
+**Template version:** v.03
 
 ## How to use this doc
 
@@ -12,6 +12,8 @@ It is also the implementation reference. **Key** names the string resource each 
 - **In code today** is `Matches`, the text the app shows instead, or `Not built` when the screen doesn't exist yet.
 - `{name}`-style placeholders are filled in by the app.
 - Words follow Terminology, if used. When a term changes there, update it here too.
+
+**Log changes:** When a decision, rule, value, or term here changes, add a Changelog entry saying what changed, from what to what, and why. Skip typos, rewording, and filling in a `TBD`. Don't keep a history in this doc. Updating **In code today** to match doesn't need an entry.
 
 Not this doc: what a word means (Terminology, if used); how a screen looks and behaves (design specs); rules the product follows (Product Rules, if used).
 

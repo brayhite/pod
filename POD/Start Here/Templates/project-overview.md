@@ -1,6 +1,6 @@
 # Project Overview
 
-**Template version:** v.02
+**Template version:** v.03
 
 ## How to use this doc
 
@@ -9,6 +9,8 @@ A one-page introduction to the project, covering what its landing page would: wh
 Write plainly, without marketing language. Describe the experience, not the screens: leave out layouts, sizes, timings, and on-screen text. If a section grows past a short paragraph or a handful of bullets, the detail belongs in another doc.
 
 Update it when the project's direction changes, not when features or screens change shape. Use `TBD` for anything not yet known rather than guessing.
+
+**Log changes:** When a decision, rule, value, or term here changes, add a Changelog entry saying what changed, from what to what, and why. Skip typos, rewording, and filling in a `TBD`. Don't keep a history in this doc.
 
 Not this doc: rules the product always follows (Product Rules, if used); how a screen looks and behaves (design specs); product words and on-screen text (Terminology and Copy, if used); what is in flight (Project Status); what's next (Backlog); shipped history (Changelog); how the system is built (Architecture / Implementation Principles, if used).
 

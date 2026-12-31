@@ -15,6 +15,7 @@ This file points to where things are. Keep it short, and put details in the docs
 | `Role Guidance/Engineering.md` | Code, app structure, technical tests, plans |
 | `Role Guidance/Design.md` | Ideas, research, flows, screens, wording |
 | `Role Guidance/Quality.md` | Test cases, reviews, deciding if work is ready. Use a new chat |
+| `Role Guidance/Docs Maintainer.md` | Finding docs that conflict or are out of date, template updates |
 
 ## Where things are
 
@@ -25,7 +26,7 @@ Read a doc when the work touches it, not all at once.
 | What's in flight | `Developer Documentation/Project Status.md` |
 | Questions and requests waiting on someone | `Developer Documentation/Open Threads.md` |
 | What to pick up next | `Developer Documentation/Backlog.md` |
-| What shipped | `Developer Documentation/Changelog.md` |
+| When and why something changed (history, not current facts) | `Developer Documentation/Changelog.md` |
 | What the project is, and who it's for | `Developer Documentation/Reference/Project Overview.md` |
 | Tech stack and how it's built | `Developer Documentation/Reference/Architecture.md` |
 | How to test | `Developer Documentation/Reference/QA and Testing.md` |
@@ -47,9 +48,10 @@ Don't read `Archive/` unless asked. It's historical only.
 
 - Write down what a new chat would need, in the doc that owns it. Don't copy it into a second doc, and don't write down what can be looked up in the code.
 - Once the product owner decides something, record it. Suggest changes to Product Rules and templates, but don't make them without approval.
+- When a decision, rule, value, or term changes in a Reference doc, add a Changelog entry: what changed, from what to what, and why.
 - When something ships: add a Changelog entry, close its Backlog row, and update any doc it changed.
 - Create new docs from `Templates/`, and add them to the table above.
-- Version histories are tables with two columns, **Date** and **Notes**, newest first. Keep one row per date, and add later changes from the same day to that row.
+- The Changelog is the project's only history. Don't add version histories to other docs.
 - When a chat is ending, offer to follow `Developer Documentation/Reference/Session Wind-Down.md`.
 
 **Last updated:** {today's date}

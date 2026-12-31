@@ -1,10 +1,12 @@
 # QA and Testing
 
-**Template version:** v.02
+**Template version:** v.03
 
 ## How to use this doc
 
 How we test **today** and what to check when reviewing work. Keep it matched to the current tests and manual checks. Start minimal; grow the checklists as the project grows.
+
+**Log changes:** When a decision, rule, value, or term here changes, add a Changelog entry saying what changed, from what to what, and why. Skip typos, rewording, and filling in a `TBD`. Don't keep a history in this doc.
 
 Not this doc: product rules (Product Rules, if used), system design (Architecture, if used), or a backlog of tests not yet written (Backlog).
 

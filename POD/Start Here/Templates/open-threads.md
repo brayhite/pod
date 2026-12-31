@@ -1,6 +1,6 @@
 # Open Threads
 
-**Template version:** v.01
+**Template version:** v.02
 
 ## How to use this doc
 
@@ -10,7 +10,7 @@ Questions and requests waiting on someone: the product owner or a role. It repla
 
 **Opening:** one or two lines, with a link for anything longer. Take the next number from **Next ID** and raise it by one. Don't reuse numbers.
 
-**For:** `Product owner`, `Engineering`, `Design`, or `Quality`.
+**For:** `Product owner`, `Engineering`, `Design`, `Quality`, or `Docs Maintainer`. Roles can't see new threads on their own. When you open one for a role, tell the product owner to start a chat with it.
 
 **Blocks:** the Backlog ID that can't move forward without this, or blank.
 

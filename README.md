@@ -7,7 +7,7 @@ POD has everything necessary to keep just the right amount of documentation and 
 ## What you get
 
 - **A one-time setup that gets you building.** `RUNFIRST.md` has your AI tool play your idea back to you, ask only what matters, set up the docs, and start on the first step in the same chat.
-- **Three roles.** Engineering, Design, and Quality guidance you can assign in any chat by saying, "You will take on the Design role."
+- **Four roles.** Engineering, Design, Quality, and Docs Maintainer guidance you can assign in any chat by saying, "You will take on the Design role."
 - **Living docs.** A small set of documents that each answer one question, so none of them go stale:
 
 
@@ -16,7 +16,7 @@ POD has everything necessary to keep just the right amount of documentation and 
 | Project Status   | What's in flight right now, and what's the next step?           |
 | Open Threads     | What questions and requests are waiting, and on whom?           |
 | Backlog          | What should we pick up next?                                    |
-| Changelog        | What shipped, and when?                                         |
+| Changelog        | What changed, when, and why?                                    |
 | Project Overview | What are we building, and for whom?                             |
 | Architecture     | What is it built with, and how does it fit together?            |
 | QA and Testing   | How do we check that work is done?                              |
@@ -32,6 +32,7 @@ POD has everything necessary to keep just the right amount of documentation and 
 ```
 POD/
 ├── How to POD.md          Human guide: setup, sessions, best practices
+├── Version History.md     Blank; for changes you make to your copy of POD
 └── Start Here/            Copy this folder to start a new project
     ├── RUNFIRST.md        One-time setup instructions for your AI tool
     ├── Developer Documentation/
@@ -40,7 +41,8 @@ POD/
     │   ├── In Progress/   Plans for work being built now
     │   └── Future Work/   Plans for work not started yet
     ├── Templates/         Blank forms for every doc
-    ├── Role Guidance/     How to work as Engineering, Design, or Quality
+    ├── Role Guidance/     How to work as Engineering, Design, Quality,
+    │                      or Docs Maintainer
     ├── Archive/           Historical docs; ignored unless you ask
     └── Code/              Your project's code
 ```
@@ -67,7 +69,7 @@ The rest of POD is plain Markdown and works the same way.
 - **Keep a clean copy of** `Start Here`**.** It's your reset button if a project's setup gets messy.
 - **Project Status only tracks what's in flight.** Put "what's next" in the Backlog and "what happened" in the Changelog.
 - **Add optional docs when you need them, not up front.** `Templates/README.md` explains when each one is worth creating.
-- **Make the files your own.** Your AI tool is told to suggest template changes rather than make them silently, and each template has a version line and history so you can track what changed.
+- **Make the files your own.** Your AI tool is told to suggest template changes rather than make them silently, and almost every file has a version number. Record your changes to POD in `POD/Version History.md`.
 
 See [POD/How to POD.md](POD/How%20to%20POD.md) for the full human guide.
 

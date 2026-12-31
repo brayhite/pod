@@ -1,5 +1,7 @@
 # Session Wind-Down
 
+**Version:** v.01
+
 ## Goal
 
 Leave a short, durable record of this chat so that the next session has context to keep the work going — even in a new chat or on a different device.
@@ -56,6 +58,8 @@ Skip narrative, debate history, and "we also discussed…" unless it changes wha
    - Add anything still waiting on the product owner or a role.
    - Close what was answered, after recording the outcome in the doc that owns it.
    - Delete rows closed more than 14 days ago.
+
+5. **Changelog** — check that this chat's shipped work is logged, along with any decision, rule, value, or term it changed in a Reference doc. Add what's missing.
 
 Ship / pause / archive workflows stay with those docs (see the Developer Documentation README); wind-down just makes Project Status and related docs true enough to resume.
 

@@ -1,12 +1,14 @@
 # Architecture
 
-**Template version:** v.05
+**Template version:** v.06
 
 ## How to use this doc
 
 **Current technical truth only.** Update when the system changes.
 
 Fill each section for this project. Use `TBD` until there is something to describe, and `None` or `Not applicable` when a section doesn't apply — don't delete sections.
+
+**Log changes:** When a decision, rule, value, or term here changes, add a Changelog entry saying what changed, from what to what, and why. Skip typos, rewording, and filling in a `TBD`. Don't keep a history in this doc.
 
 Not this doc: product rules (Product Rules, if used); coding style and conventions (Implementation Principles); shipped history (Changelog); this week's work (Project Status).
 

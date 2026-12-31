@@ -1,6 +1,6 @@
 # Product Rules
 
-**Template version:** v.01
+**Template version:** v.02
 
 ## How to use this doc
 
@@ -9,6 +9,8 @@ Rules the product always follows, from the user's point of view, whatever the fe
 Write each rule as behavior a user would notice: what always happens, or never happens. Give it a one-line *Why:* so it isn't reopened. Leave out sizes, timings, and on-screen text; those live in the design specs and Copy. Rules for a single feature live in that feature's own doc (for a game, its game modes doc); this doc holds the rules that cross features.
 
 Add or change a rule only with the product owner's approval. Use `TBD` rather than guessing.
+
+**Log changes:** When a decision, rule, value, or term here changes, add a Changelog entry saying what changed, from what to what, and why. Skip typos, rewording, and filling in a `TBD`. Don't keep a history in this doc.
 
 Not this doc: what the project is and who it's for (Project Overview); how the code enforces a rule (Architecture / Implementation Principles, if used); words and on-screen text (Terminology / Copy, if used); open work (Backlog).
 
